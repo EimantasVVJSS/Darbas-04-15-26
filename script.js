@@ -1,157 +1,3 @@
-// let name;
-// let age;
-// let veikla;
-
-
-// const sar = {
-//     name : "Algimantas",
-//     age : 25,
-//     veikla : 'IT SPEC'
-// }
-
-// if (age < 18) {
-//     console.log("Energetiniai: granted")
-// }else {
-//     console.log('energetinai: denied')
-// }
-
-// const animal = 'cat'
-
-// if(animal == "cat") {
-//     console.log('taip kate')
-// } else {
-//     console.log('ne kate')
-// }
-
-// if(animal == "dog") {
-//     console.log('taip dog')
-// } else {
-//     console.log('ne kate')
-// }
-
-
-// switch (animal) {
-//     case 'dog':
-//         console.log('taip suo');
-//         break;
-//     case 'cat':
-//         console.log('taip kate');
-//         break;
-//     default:
-//         console.log('n/a')
-//         break;
-//     }
-
-
-//     const foo = 5;
-// let output = "Output: ";
-// switch (foo) {
-//   case 0:
-//     output += "So ";
-//   case 1:
-//     output += "What ";
-//     output += "Is ";
-//   case 2:
-//     output += "Your ";
-//   case 3:
-//     output += "Name";
-//   case 4:
-//     output += "?";
-//     console.log(output);
-//     break;
-//   case 5:
-//     output += "!";
-//     console.log(output);
-//     break;
-//   default:
-//     console.log("Please pick a number from 0 to 5!");
-// }
-
-
-
-
-
-
-// uzd 1
-// const diena = 5;
-
-// switch(diena) { 
-//     case 1: 
-//         console.log('pirmadienis');
-//         break;
-//     case 2:
-//         console.log('antradienis');
-//         break;
-//     case 3:
-//         console.log('treciadienis');
-//         break;
-//     case 4:
-//         console.log('ketvirtadienis');
-//         break;
-//     case 5:
-//         console.log('penktadienis');
-//         break;
-//     case 6:
-//         console.log('sestadienis');
-//         break;
-//     case 7:
-//         console.log('sekmadienis');
-//         break;
-//     default:
-//         console.log('Neteisingai nurodytas skaicius');
-// }
-
-// // uzd 2 
-
-// const men = 'Rugsejis';
-
-// switch(men) { 
-//     case 'Sausis': 
-//         console.log('Sausis!');
-//         break;
-//     case 'Vasaris':
-//         console.log('Vasaris!');
-//         break;
-//     case 'Kovas':
-//         console.log('Kovas!');
-//         break;
-//     case 'Balandis':
-//         console.log('Balandis!');
-//         break;
-//     case 'Geguze':
-//         console.log('Geguze!');
-//         break;
-//     case 'Birzelis':
-//         console.log('Birzelis!');
-//         break;
-//     case 'Liepa':
-//         console.log('Liepa!');
-//         break;
-//     case 'Rugpjutis': 
-//         console.log('Rugpjutis');
-//         break;
-//     case 'Rugsejis': 
-//         console.log('Rugsejis');
-//         break;
-//     case 'spalis':
-//         console.log('Spalis!');
-//         break;
-//     case 'lapkritis':
-//         console.log('lapkritis!');
-//         break;
-//     case 12:
-//         console.log('Gruodis!');
-//         break;
-//     default:
-//         console.log('Irasytas ne menesio pavadinimas');
-// }
-
-
-// conditionals
-// uzd1
-
-
-
 const sk1 = 4;
 const sk2 = 6;
 if (sk1 > sk2) {
@@ -265,3 +111,52 @@ switch(diena) {
 }
 
 // uzd 7 
+
+const sportas = 'krepsinis'
+
+switch(sportas) { 
+    case 'futbolas': 
+        console.log('Futbolas - reike futbolo kamuolio');
+        break;
+    case 'krepsinis':
+        console.log('Krepsinis - Reikia krepsinio kamuolio');
+        break;
+    case 'tenisas':
+        console.log('Tenisas - reikia rakeciu ir teniso kamuoliuko');
+        break;
+}
+
+// uzd 8
+
+const skaicius1 = 9;
+
+if (skaicius1 % 2 === 0) {
+    console.log(skaicius1 + " yra lyginis");
+} else {
+    console.log(skaicius1 + " yra nelyginis");
+}
+
+// 9 uzd
+
+const studIvert = 49
+
+if (studIvert > 50) {
+    console.log('Laikė')
+} else if (50 > studIvert) {
+    console.log('nelaikė')
+}
+
+// 10 uzd
+const salis = 'Japonija'
+
+switch(salis) { 
+    case 'Lietuva': 
+        console.log(' „Sveiki“ Lietuvoje');
+        break;
+    case 'Japonija':
+        console.log(' "こんにちは“ Japonijoje');
+        break;
+    case 'Italija':
+        console.log('„Ciao“ Italijoje');
+        break;
+}
